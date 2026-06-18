@@ -69,4 +69,13 @@ describe("multiply", () =>{
 
     })
 
+
+    it("should multiply two negative numbers correctly", () =>{
+
+        const product = multiply(-300, -400)
+
+        expect(product).toBe(120000)
+        
+    })
+
 })
