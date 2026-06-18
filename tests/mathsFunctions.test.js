@@ -119,6 +119,14 @@ describe("power", () =>{
             expect(powerResult).toBe(8)
 
         })
+
+        it("should return 1 when the exponent is 0", () =>{
+
+            const powerResult = power(2, 0)
+
+            expect(powerResult).toBe(1)
+            
+        })
     
     })
 
