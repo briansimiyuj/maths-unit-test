@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { add } from "../src/mathsFunctions"
+import { add, subtract } from "../src/mathsFunctions"
 
 describe("add", () =>{
 
@@ -24,7 +24,19 @@ describe("add", () =>{
         const sum = add(-300, -400)
 
         expect(sum).toBe(-700)
-        
+
+    })
+
+})
+
+describe("subtract", () =>{
+
+    it("should subtract two positive numbers correctly", () =>{
+
+        const difference = subtract(800, 400)
+
+        expect(difference).toBe(400)
+
     })
 
 })
