@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { add, divide, multiply, subtract } from "../src/mathsFunctions"
+import { add, divide, multiply, power, subtract } from "../src/mathsFunctions"
 
 describe("add", () =>{
 
@@ -103,6 +103,22 @@ describe("divide", () =>{
         const quotient = divide(800, 0)
 
         expect(quotient).toBeNaN()
+    
+    })
+
+})
+
+describe("power", () =>{
+
+    describe("when the base is positive", () =>{
+
+        it("should return the correct power", () =>{
+
+            const powerResult = power(2, 3)
+
+            expect(powerResult).toBe(8)
+
+        })
     
     })
 
