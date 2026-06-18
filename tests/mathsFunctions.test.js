@@ -98,4 +98,12 @@ describe("divide", () =>{
 
     })
 
+    it("should return NaN when dividing by 0", () =>{
+    
+        const quotient = divide(800, 0)
+
+        expect(quotient).toBeNaN()
+    
+    })
+
 })
