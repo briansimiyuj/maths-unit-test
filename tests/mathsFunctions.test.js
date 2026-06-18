@@ -75,7 +75,15 @@ describe("multiply", () =>{
         const product = multiply(-300, -400)
 
         expect(product).toBe(120000)
-        
+
+    })
+
+    it("should return 0 when multiplying by 0", () =>{
+    
+        const product = multiply(300, 0)
+
+        expect(product).toBe(0)
+    
     })
 
 })
