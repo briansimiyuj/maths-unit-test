@@ -39,4 +39,12 @@ describe("subtract", () =>{
 
     })
 
+    it("should subtract larger number from smaller number correctly", () =>{
+
+        const difference = subtract(400, 800)
+
+        expect(difference).toBe(-400)
+
+    })
+
 })
