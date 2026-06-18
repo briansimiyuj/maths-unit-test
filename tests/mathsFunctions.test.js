@@ -125,7 +125,15 @@ describe("power", () =>{
             const powerResult = power(2, 0)
 
             expect(powerResult).toBe(1)
-            
+
+        })
+
+        it("should return the base when the exponent is 1", () =>{
+        
+            const powerResult = power(2, 1)
+
+            expect(powerResult).toBe(2)
+        
         })
     
     })
