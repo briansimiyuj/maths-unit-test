@@ -182,4 +182,12 @@ describe("square", () =>{
     
     })
 
+    it("should return a positive square if the base is negative", () =>{
+    
+        const squareResult = square(-3)
+
+        expect(squareResult).toBe(9)
+    
+    })
+
 })
