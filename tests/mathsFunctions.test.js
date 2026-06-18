@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { add, multiply, subtract } from "../src/mathsFunctions"
+import { add, divide, multiply, subtract } from "../src/mathsFunctions"
 
 describe("add", () =>{
 
@@ -84,6 +84,18 @@ describe("multiply", () =>{
 
         expect(product).toBe(0)
     
+    })
+
+})
+
+describe("divide", () =>{
+
+    it("should divide two positive numbers correctly", () =>{
+
+        const quotient = divide(800, 400)
+
+        expect(quotient).toBe(2)
+
     })
 
 })
