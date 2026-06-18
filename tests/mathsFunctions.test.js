@@ -19,4 +19,12 @@ describe("add", () =>{
 
     })
 
+    it("should add two negative numbers correctly", () =>{
+
+        const sum = add(-300, -400)
+
+        expect(sum).toBe(-700)
+        
+    })
+
 })
