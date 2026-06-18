@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { add, divide, multiply, power, squareRoot, subtract } from "../src/mathsFunctions"
+import { add, divide, multiply, power, square, squareRoot, subtract } from "../src/mathsFunctions"
 
 describe("add", () =>{
 
@@ -168,6 +168,18 @@ describe("sqrt", () =>{
 
         expect(sqrtResult).toBeNaN()
 
+    })
+
+})
+
+describe("square", () =>{
+
+    it("should return the correct square", () =>{
+    
+        const squareResult = square(3)
+
+        expect(squareResult).toBe(9)
+    
     })
 
 })
