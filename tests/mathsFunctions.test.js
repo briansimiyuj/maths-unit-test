@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { add, subtract } from "../src/mathsFunctions"
+import { add, multiply, subtract } from "../src/mathsFunctions"
 
 describe("add", () =>{
 
@@ -47,4 +47,16 @@ describe("subtract", () =>{
 
     })
 
+})
+
+describe("multiply", () =>{
+
+    it("should multiply two positive numbers correctly", () =>{
+
+        const product = multiply(300, 400)
+
+        expect(product).toBe(120000)
+
+    })
+    
 })
