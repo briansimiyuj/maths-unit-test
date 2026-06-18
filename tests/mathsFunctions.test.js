@@ -11,4 +11,12 @@ describe("add", () =>{
     
     })
 
+    it("should add a positive and a negative number correctly", () =>{
+
+        const sum = add(300, -400)
+
+        expect(sum).toBe(-100)
+
+    })
+
 })
