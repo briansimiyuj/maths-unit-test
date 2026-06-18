@@ -162,4 +162,12 @@ describe("sqrt", () =>{
 
     })
 
+    it("should return NaN when the argument is negative", () =>{
+
+        const sqrtResult = squareRoot(-9)
+
+        expect(sqrtResult).toBeNaN()
+
+    })
+
 })
