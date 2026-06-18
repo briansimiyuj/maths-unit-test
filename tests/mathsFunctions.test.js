@@ -58,5 +58,15 @@ describe("multiply", () =>{
         expect(product).toBe(120000)
 
     })
+
     
+
+    it("should multiply a positive and a negative number correctly", () =>{
+
+        const product = multiply(300, -400)
+
+        expect(product).toBe(-120000)
+
+    })
+
 })
