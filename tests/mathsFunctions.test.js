@@ -138,4 +138,16 @@ describe("power", () =>{
     
     })
 
+    describe("when the base is negative", () =>{
+
+        it("should return the correct power", () =>{
+
+            const powerResult = power(-2, 3)
+
+            expect(powerResult).toBe(-8)
+
+        })
+
+    })
+
 })
